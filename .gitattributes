@@ -1,0 +1,5 @@
+*.glb binary
+*.cmd text eol=crlf
+*.md text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf

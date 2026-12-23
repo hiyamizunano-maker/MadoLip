@@ -1,0 +1,14 @@
+MadoLip.json
+MadoLip.json.tmp
+*.pfx
+*.p12
+*.key
+*.exe
+*.obj
+*.log
+*.lib
+*.exp
+*.vrm
+*.zip
+.vs/
+work/
